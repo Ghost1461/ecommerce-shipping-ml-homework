@@ -17,7 +17,6 @@ Term project for **CME 4403 Machine Learning** (Dokuz Eylül University, 2026–
 | `Train.csv` | The dataset |
 | `requirements.txt` | Python dependencies |
 | `report/Final_Report_IEEE.pdf`, `.docx` | Final report in the IEEE conference template |
-| `presentation/Final_Presentation.pptx` | 15-slide final presentation (with animations and speaker notes) |
 | `report/figures/`, `report/results.json` | Figures and tables written by the notebook (used in the report) |
 
 ## How to run
@@ -55,4 +54,4 @@ Every shipment with `Discount_offered` above 10, and every record with an `ID` u
 
 - Dataset: Kaggle, "E-Commerce Shipping Data" (link above).
 - Libraries: pandas, NumPy, scikit-learn, Matplotlib, Seaborn.
-- AI assistance: the modeling, error-analysis and fairness code, this README and the report text were prepared with the help of Claude (Anthropic), an AI assistant, and reviewed by the team.
+- AI assistance: **the project design and plan are the authors' own** (the problem, the dataset, the choice of the four models, the analysis plan, and the earlier progress report and EDA/preprocessing notebook), and the authors directed and reviewed all work. **Most of the implementation and writing was done with Claude (Anthropic), an AI assistant**: the modeling, error-analysis and fairness code, the figures, this README, the report text and the presentation.
