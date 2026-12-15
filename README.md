@@ -17,6 +17,7 @@ Term project for **CME 4403 Machine Learning** (Dokuz Eylül University, 2026–
 | `Train.csv` | The dataset |
 | `requirements.txt` | Python dependencies |
 | `report/Final_Report_IEEE.pdf`, `.docx` | Final report in the IEEE conference template |
+| `presentation/Final_Presentation.pptx` | 15-slide final presentation (with animations and speaker notes) |
 | `report/figures/`, `report/results.json` | Figures and tables written by the notebook (used in the report) |
 
 ## How to run
