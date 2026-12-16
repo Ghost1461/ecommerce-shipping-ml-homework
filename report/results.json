@@ -1,0 +1,589 @@
+{
+ "dataset": {
+  "rows": 10999,
+  "delayed": 6563,
+  "on_time": 4436,
+  "first_on_time_id": 3136,
+  "delay_rate_after_block": 0.43591,
+  "train": 8799,
+  "test": 2200,
+  "mode_delay_rate_pct": {
+   "Flight": 60.16,
+   "Ship": 59.76,
+   "Road": 58.81
+  },
+  "outliers": {
+   "Customer_care_calls": {
+    "Outlier Count": 0.0,
+    "Outlier Percentage": 0.0
+   },
+   "Customer_rating": {
+    "Outlier Count": 0.0,
+    "Outlier Percentage": 0.0
+   },
+   "Cost_of_the_Product": {
+    "Outlier Count": 0.0,
+    "Outlier Percentage": 0.0
+   },
+   "Prior_purchases": {
+    "Outlier Count": 1003.0,
+    "Outlier Percentage": 9.12
+   },
+   "Discount_offered": {
+    "Outlier Count": 2209.0,
+    "Outlier Percentage": 20.08
+   },
+   "Weight_in_gms": {
+    "Outlier Count": 0.0,
+    "Outlier Percentage": 0.0
+   }
+  }
+ },
+ "cv": {
+  "KNN": {
+   "accuracy": 0.662121,
+   "precision": 0.829759,
+   "recall": 0.546857,
+   "f1": 0.658775,
+   "roc_auc": 0.732327,
+   "best_settings": {
+    "n_neighbors": 301,
+    "weights": "uniform"
+   }
+  },
+  "Logistic Regression": {
+   "accuracy": 0.625754,
+   "precision": 0.647811,
+   "recall": 0.816952,
+   "f1": 0.722578,
+   "roc_auc": 0.725428,
+   "best_settings": {
+    "C": 0.001
+   }
+  },
+  "Decision Tree": {
+   "accuracy": 0.680303,
+   "precision": 0.932207,
+   "recall": 0.500762,
+   "f1": 0.651334,
+   "roc_auc": 0.744249,
+   "best_settings": {
+    "max_depth": 4,
+    "min_samples_leaf": 10
+   }
+  },
+  "Random Forest": {
+   "accuracy": 0.677576,
+   "precision": 0.858818,
+   "recall": 0.551429,
+   "f1": 0.670865,
+   "roc_auc": 0.742114,
+   "best_settings": {
+    "max_depth": 5,
+    "min_samples_leaf": 20,
+    "n_estimators": 300
+   }
+  }
+ },
+ "tuning": {
+  "KNN": {
+   "accuracy (default)": 0.6378,
+   "accuracy (tuned)": 0.662121,
+   "ROC AUC (default)": 0.706255,
+   "ROC AUC (tuned)": 0.732327
+  },
+  "Logistic Regression": {
+   "accuracy (default)": 0.638483,
+   "accuracy (tuned)": 0.625754,
+   "ROC AUC (default)": 0.72022,
+   "ROC AUC (tuned)": 0.725428
+  },
+  "Decision Tree": {
+   "accuracy (default)": 0.64212,
+   "accuracy (tuned)": 0.680303,
+   "ROC AUC (default)": 0.625745,
+   "ROC AUC (tuned)": 0.744249
+  },
+  "Random Forest": {
+   "accuracy (default)": 0.648143,
+   "accuracy (tuned)": 0.677576,
+   "ROC AUC (default)": 0.730366,
+   "ROC AUC (tuned)": 0.742114
+  }
+ },
+ "test": {
+  "Baseline: always delayed": {
+   "accuracy": 0.596818,
+   "precision": 0.596818,
+   "recall": 1.0,
+   "f1": 0.747509,
+   "roc_auc": 0.5
+  },
+  "Baseline: discount > 10 rule": {
+   "accuracy": 0.64,
+   "precision": 1.0,
+   "recall": 0.396801,
+   "f1": 0.568157,
+   "roc_auc": 0.698401
+  },
+  "KNN": {
+   "accuracy": 0.670909,
+   "precision": 0.855247,
+   "recall": 0.539985,
+   "f1": 0.661998,
+   "roc_auc": 0.734443
+  },
+  "Logistic Regression": {
+   "accuracy": 0.637273,
+   "precision": 0.660636,
+   "recall": 0.80655,
+   "f1": 0.726337,
+   "roc_auc": 0.729837
+  },
+  "Decision Tree": {
+   "accuracy": 0.674091,
+   "precision": 0.947447,
+   "recall": 0.480579,
+   "f1": 0.637696,
+   "roc_auc": 0.746931
+  },
+  "Random Forest": {
+   "accuracy": 0.674545,
+   "precision": 0.881226,
+   "recall": 0.525514,
+   "f1": 0.658397,
+   "roc_auc": 0.748385
+  }
+ },
+ "feature_sets": {
+  "all features": {
+   "KNN": {
+    "accuracy": 0.670909,
+    "precision": 0.855247,
+    "recall": 0.539985,
+    "f1": 0.661998,
+    "roc_auc": 0.734443
+   },
+   "Logistic Regression": {
+    "accuracy": 0.637273,
+    "precision": 0.660636,
+    "recall": 0.80655,
+    "f1": 0.726337,
+    "roc_auc": 0.729837
+   },
+   "Decision Tree": {
+    "accuracy": 0.674091,
+    "precision": 0.947447,
+    "recall": 0.480579,
+    "f1": 0.637696,
+    "roc_auc": 0.746931
+   },
+   "Random Forest": {
+    "accuracy": 0.674545,
+    "precision": 0.881226,
+    "recall": 0.525514,
+    "f1": 0.658397,
+    "roc_auc": 0.748385
+   }
+  },
+  "without discount": {
+   "KNN": {
+    "accuracy": 0.646364,
+    "precision": 0.697709,
+    "recall": 0.718964,
+    "f1": 0.708177,
+    "roc_auc": 0.731344
+   },
+   "Logistic Regression": {
+    "accuracy": 0.636818,
+    "precision": 0.661432,
+    "recall": 0.80198,
+    "f1": 0.724957,
+    "roc_auc": 0.693168
+   },
+   "Decision Tree": {
+    "accuracy": 0.685455,
+    "precision": 0.968326,
+    "recall": 0.488957,
+    "f1": 0.649798,
+    "roc_auc": 0.745277
+   },
+   "Random Forest": {
+    "accuracy": 0.658182,
+    "precision": 0.726027,
+    "recall": 0.686215,
+    "f1": 0.70556,
+    "roc_auc": 0.747608
+   }
+  },
+  "without calls and rating": {
+   "KNN": {
+    "accuracy": 0.668636,
+    "precision": 0.843529,
+    "recall": 0.546078,
+    "f1": 0.662968,
+    "roc_auc": 0.735931
+   },
+   "Logistic Regression": {
+    "accuracy": 0.648182,
+    "precision": 0.669178,
+    "recall": 0.811881,
+    "f1": 0.733655,
+    "roc_auc": 0.735539
+   },
+   "Decision Tree": {
+    "accuracy": 0.678636,
+    "precision": 0.964724,
+    "recall": 0.479056,
+    "f1": 0.640204,
+    "roc_auc": 0.736487
+   },
+   "Random Forest": {
+    "accuracy": 0.671364,
+    "precision": 0.883117,
+    "recall": 0.517898,
+    "f1": 0.652904,
+    "roc_auc": 0.747122
+   }
+  },
+  "without gender": {
+   "KNN": {
+    "accuracy": 0.668182,
+    "precision": 0.874198,
+    "recall": 0.51866,
+    "f1": 0.651052,
+    "roc_auc": 0.736419
+   },
+   "Logistic Regression": {
+    "accuracy": 0.637727,
+    "precision": 0.66125,
+    "recall": 0.805788,
+    "f1": 0.726399,
+    "roc_auc": 0.729467
+   },
+   "Decision Tree": {
+    "accuracy": 0.674091,
+    "precision": 0.947447,
+    "recall": 0.480579,
+    "f1": 0.637696,
+    "roc_auc": 0.746931
+   },
+   "Random Forest": {
+    "accuracy": 0.676818,
+    "precision": 0.908967,
+    "recall": 0.50952,
+    "f1": 0.653001,
+    "roc_auc": 0.752114
+   }
+  }
+ },
+ "confusion": {
+  "KNN": [
+   [
+    767,
+    120
+   ],
+   [
+    604,
+    709
+   ]
+  ],
+  "Logistic Regression": [
+   [
+    343,
+    544
+   ],
+   [
+    254,
+    1059
+   ]
+  ],
+  "Decision Tree": [
+   [
+    852,
+    35
+   ],
+   [
+    682,
+    631
+   ]
+  ],
+  "Random Forest": [
+   [
+    794,
+    93
+   ],
+   [
+    623,
+    690
+   ]
+  ]
+ },
+ "best_model": "Decision Tree",
+ "errors": {
+  "region": {
+   "ID < 3136": {
+    "n": 611.0,
+    "delayed share": 1.0,
+    "accuracy": 0.983633,
+    "missed delays (FN)": 10.0,
+    "false alarms (FP)": 0.0,
+    "recall": 0.983633,
+    "false alarm rate": null,
+    "predicted delayed": 0.983633
+   },
+   "ID >= 3136": {
+    "n": 1589.0,
+    "delayed share": 0.441787,
+    "accuracy": 0.555066,
+    "missed delays (FN)": 672.0,
+    "false alarms (FP)": 35.0,
+    "recall": 0.042735,
+    "false alarm rate": 0.039459,
+    "predicted delayed": 0.040906
+   }
+  },
+  "mode": {
+   "Flight": {
+    "n": 357.0,
+    "delayed share": 0.591036,
+    "accuracy": 0.680672,
+    "missed delays (FN)": 111.0,
+    "false alarms (FP)": 3.0,
+    "recall": 0.473934,
+    "false alarm rate": 0.020548,
+    "predicted delayed": 0.288515
+   },
+   "Road": {
+    "n": 362.0,
+    "delayed share": 0.59116,
+    "accuracy": 0.665746,
+    "missed delays (FN)": 118.0,
+    "false alarms (FP)": 3.0,
+    "recall": 0.448598,
+    "false alarm rate": 0.02027,
+    "predicted delayed": 0.273481
+   },
+   "Ship": {
+    "n": 1481.0,
+    "delayed share": 0.599595,
+    "accuracy": 0.674544,
+    "missed delays (FN)": 453.0,
+    "false alarms (FP)": 29.0,
+    "recall": 0.489865,
+    "false alarm rate": 0.048904,
+    "predicted delayed": 0.313302
+   }
+  },
+  "importance": {
+   "high": {
+    "n": 180.0,
+    "delayed share": 0.655556,
+    "accuracy": 0.683333,
+    "missed delays (FN)": 55.0,
+    "false alarms (FP)": 2.0,
+    "recall": 0.533898,
+    "false alarm rate": 0.032258,
+    "predicted delayed": 0.361111
+   },
+   "low": {
+    "n": 1083.0,
+    "delayed share": 0.574331,
+    "accuracy": 0.671283,
+    "missed delays (FN)": 341.0,
+    "false alarms (FP)": 15.0,
+    "recall": 0.451768,
+    "false alarm rate": 0.032538,
+    "predicted delayed": 0.273315
+   },
+   "medium": {
+    "n": 937.0,
+    "delayed share": 0.611526,
+    "accuracy": 0.67556,
+    "missed delays (FN)": 286.0,
+    "false alarms (FP)": 18.0,
+    "recall": 0.500873,
+    "false alarm rate": 0.049451,
+    "predicted delayed": 0.325507
+   }
+  },
+  "gender": {
+   "F": {
+    "n": 1070.0,
+    "delayed share": 0.595327,
+    "accuracy": 0.690654,
+    "missed delays (FN)": 314.0,
+    "false alarms (FP)": 17.0,
+    "recall": 0.507064,
+    "false alarm rate": 0.039261,
+    "predicted delayed": 0.317757
+   },
+   "M": {
+    "n": 1130.0,
+    "delayed share": 0.59823,
+    "accuracy": 0.658407,
+    "missed delays (FN)": 368.0,
+    "false alarms (FP)": 18.0,
+    "recall": 0.455621,
+    "false alarm rate": 0.039648,
+    "predicted delayed": 0.288496
+   }
+  }
+ },
+ "curves": {
+  "KNN": {
+   "parameter": "n_neighbors",
+   "values": [
+    1.0,
+    3.0,
+    5.0,
+    11.0,
+    21.0,
+    31.0,
+    51.0,
+    101.0,
+    201.0,
+    301.0
+   ],
+   "training": [
+    1.0,
+    0.896,
+    0.8579,
+    0.8116,
+    0.7882,
+    0.777,
+    0.7651,
+    0.7543,
+    0.7473,
+    0.7442
+   ],
+   "validation": [
+    0.6248,
+    0.6927,
+    0.7063,
+    0.7111,
+    0.7206,
+    0.7222,
+    0.7233,
+    0.7262,
+    0.7276,
+    0.7323
+   ]
+  },
+  "Logistic Regression": {
+   "parameter": "C",
+   "values": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0
+   ],
+   "training": [
+    0.7269,
+    0.7276,
+    0.7272,
+    0.725,
+    0.7243,
+    0.7242
+   ],
+   "validation": [
+    0.7253,
+    0.7254,
+    0.7236,
+    0.7209,
+    0.7202,
+    0.7202
+   ]
+  },
+  "Decision Tree": {
+   "parameter": "max_depth",
+   "values": [
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    16.0,
+    20.0
+   ],
+   "training": [
+    0.7355,
+    0.7476,
+    0.7547,
+    0.763,
+    0.7732,
+    0.7951,
+    0.8227,
+    0.8502,
+    0.8855,
+    0.8959
+   ],
+   "validation": [
+    0.734,
+    0.7438,
+    0.7442,
+    0.7404,
+    0.738,
+    0.732,
+    0.7327,
+    0.7283,
+    0.7239,
+    0.7254
+   ]
+  },
+  "Random Forest": {
+   "parameter": "max_depth",
+   "values": [
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    16.0,
+    20.0
+   ],
+   "training": [
+    0.7502,
+    0.76,
+    0.7749,
+    0.7939,
+    0.8133,
+    0.8536,
+    0.8783,
+    0.8928,
+    0.898,
+    0.8981
+   ],
+   "validation": [
+    0.7413,
+    0.7415,
+    0.7429,
+    0.7421,
+    0.7406,
+    0.7377,
+    0.7378,
+    0.7389,
+    0.7377,
+    0.738
+   ]
+  }
+ },
+ "importance_top": {
+  "Discount_offered": 0.52794,
+  "Weight_in_gms": 0.346104,
+  "Prior_purchases": 0.04637,
+  "Cost_of_the_Product": 0.040688,
+  "Customer_care_calls": 0.017887,
+  "Customer_rating": 0.004561,
+  "Product_importance_high": 0.002486,
+  "Warehouse_block_D": 0.001665
+ }
+}
