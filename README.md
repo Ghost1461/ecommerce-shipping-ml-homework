@@ -1,6 +1,6 @@
 # E-Commerce Shipping Delivery Prediction
 
-Term project for **CME 4403 Machine Learning** (Dokuz Eylül University, 2026–2027).
+Term project for **CME 4403 Machine Learning** (Dokuz Eylül University, 2026–2027 fall semester).
 
 **Task:** binary classification. Predict whether an e-commerce shipment is delayed (`Reached.on.Time_Y.N`: 0 = on time, 1 = delayed) from 10 shipment, product and customer features.
 
